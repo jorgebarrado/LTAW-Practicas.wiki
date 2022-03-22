@@ -1,4 +1,4 @@
-Welcome to the LTAW-Practicas wiki!
+![Negro Blanco Fotografía Contabilidad Servicio Sitio Web](https://user-images.githubusercontent.com/79644236/159463804-4f3dc7a2-5559-441e-bbc1-f658e67dca8f.png)
 # Índice
 * [CV](#CV)
 * [Equipo](#Equipo)
