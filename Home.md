@@ -1,4 +1,4 @@
-![Negro Blanco Fotografía Contabilidad Servicio Sitio Web](https://user-images.githubusercontent.com/79644236/159463804-4f3dc7a2-5559-441e-bbc1-f658e67dca8f.png)
+![](https://github.com/jorgebarrado/LTAW-Practicas/raw/main/P0/WIKI/Negro%20Blanco%20Fotograf%C3%ADa%20Contabilidad%20Servicio%20Sitio%20Web.png)
 # Índice
 * [CV](#CV)
 * [Equipo](#Equipo)
