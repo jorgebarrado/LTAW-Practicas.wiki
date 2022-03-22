@@ -16,12 +16,12 @@
 ## Otros datos
 * Carnet de conducir y vehículo propio  
 # Equipo
-|FABRICANTE|MODELO|PROCESADOR|MEMORIA FISICA (RAM)|
-|---------|-------|------|------|
-|ASUSTek COMPUTER INC.|UX430UA|Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz   2.90 GHz|8,00 GB (7,89 GB usable)|
+|FABRICANTE|MODELO|PROCESADOR|MEMORIA FISICA (RAM)||
+|---------|-------|------|------|------|
+|ASUSTek COMPUTER INC.|UX430UA|Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz   2.90 GHz|8,00 GB (7,89 GB usable)|![](https://github.com/jorgebarrado/LTAW-Practicas/blob/main/P0/WIKI/AsusZenBookUX430UA-DH74__1_.jpg)|
 
 # Enlaces
 * **Universidad:** [Universidad Rey Juan Carlos](https://www.urjc.es/)
 * **Wiki de la asignatura:** [Wiki LTAW](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
 # Licencia 
-![image](https://user-images.githubusercontent.com/79644236/159267506-34795d13-5a44-44e5-b31b-5789c66bfb26.png)
+![](https://github.com/jorgebarrado/LTAW-Practicas/raw/main/P0/WIKI/licencia.png)
