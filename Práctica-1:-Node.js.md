@@ -10,9 +10,9 @@ Vamos a explicar la parte técnica de es proyecto por si estas interesado en pon
 |NOMBRE|TIPO DE ARCHIVOS|NUMERO DE ARCHIVOS|INFORMACION|
 |---------|-------|------|------|
 |Fotos|Carpeta|16|Contiene las 16 imágenes que hemos utilizado|
-|error.html - home.html - Map.html - MyPad.html - MyPhone.html - MyPods.html - MyWatch.html|HTML||------|
-|---------|-------|------|------|
-|---------|-------|------|------|
+|error.html - home.html - Map.html - MyPad.html - MyPhone.html - MyPods.html - MyWatch.html|HTML|7|------|
+|style.css - productos.css|CSS|2|------|
+|tienda.js|JavaScript|1|------|
 
   
 # Manual de usuario
