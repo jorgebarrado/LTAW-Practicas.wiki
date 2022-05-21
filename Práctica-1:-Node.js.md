@@ -13,6 +13,10 @@ Vamos a explicar la parte técnica de es proyecto por si estas interesado en pon
 |error.html - home.html - Map.html - MyPad.html - MyPhone.html - MyPods.html - MyWatch.html|HTML|7|------|
 |style.css - productos.css|CSS|2|------|
 |tienda.js|JavaScript|1|------|
+|FontsFree-Net-SFProText-Regular.ttf|ttf|1|------|
+|README.md|md|1|------|
+
+
 
   
 # Manual de usuario
