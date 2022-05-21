@@ -7,7 +7,13 @@
 Vamos a explicar la parte técnica de es proyecto por si estas interesado en ponerlo en marcha, realizar pruebas o modificarlo.
 
 ## Archivos
-
+|ARCHIVO|INFORMACION||
+|---------|-------|------|
+|fotos|-------|------|
+|error.html|-------|------|
+|---------|-------|------|
+|---------|-------|------|
+|---------|-------|------|
   
 # Manual de usuario
 
