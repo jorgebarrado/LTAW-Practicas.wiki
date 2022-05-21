@@ -7,13 +7,13 @@
 Vamos a explicar la parte técnica de es proyecto por si estas interesado en ponerlo en marcha, realizar pruebas o modificarlo.
 
 ## Archivos
-|ARCHIVO|INFORMACION||
-|---------|-------|------|
-|fotos|-------|------|
-|error.html|-------|------|
-|---------|-------|------|
-|---------|-------|------|
-|---------|-------|------|
+|NOMBRE|TIPO DE ARCHIVOS|NUMERO DE ARCHIVOS|INFORMACION|
+|---------|-------|------|------|
+|Fotos|Carpeta|16|Contiene las 16 imágenes que hemos utilizado|
+|error.html - home.html - Map.html - MyPad.html - MyPhone.html - MyPods.html - MyWatch.html|HTML||------|
+|---------|-------|------|------|
+|---------|-------|------|------|
+
   
 # Manual de usuario
 
