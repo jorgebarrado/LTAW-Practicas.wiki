@@ -36,10 +36,10 @@ npm i colors
 
 2. Despues escribe en el terminal `node server.js`
 3. En un navegador de tu elección introduce la dirección ip del localhost **(127.0.0.1)** con el puerto donde esta escuchando el servidor **(9090)** `127.0.0.1:9090`
-3. Ahora ya estas en el chat que lo podrás abrir tantas veces como usuarios quieras conectar
-4. En el chat puedes cambiar tu nick o bien no poner nada y se quedara el nick por defecto 'Desconocido'
-5. Luego escribe el mensaje que quieras y dale a ENTER para enviarlo al resto de usuarios conectados.
-6. Podrás solicitar ciertos recursos especiales escribiendo en la caja de mensajes:
+4. Ahora ya estas en el chat que lo podrás abrir tantas veces como usuarios quieras conectar
+5. En el chat puedes cambiar tu nick o bien no poner nada y se quedara el nick por defecto 'Desconocido'
+6. Luego escribe el mensaje que quieras y dale a ENTER para enviarlo al resto de usuarios conectados.
+7. Podrás solicitar ciertos recursos especiales escribiendo en la caja de mensajes:
 * **/help'** - Mostrar los comandos soportados.
 * **/list** - Mostrar el numero de usuarios conectados.
 * **/hello** - El servidor te devuelve el saludo.
@@ -48,7 +48,6 @@ npm i colors
 Además el chat informara de forma automática las conexiones y desconexiones de otros usuarios y cuando esta escribiendo alguien.
 
 # Mejoras
-Se ha trabajado mucho el diseño de cada pagina para que sea más atractivo para el usuario.
 
 * Permitir que los usuarios eligan su nick. 
 * Avisar cuando un usuario esta escribiendo.
