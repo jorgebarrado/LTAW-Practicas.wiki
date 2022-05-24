@@ -30,7 +30,5 @@ Vamos a explicar la parte técnica de es proyecto por si estas interesado en pon
 # Mejoras
 Se ha trabajado mucho el diseño de cada pagina para que sea más atractivo para el usuario.
 
-* **Universidad:** [Universidad Rey Juan Carlos](https://www.urjc.es/)
-* **Wiki de la asignatura:** [Wiki LTAW](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
 # Licencia 
 ![](https://github.com/jorgebarrado/LTAW-Practicas/raw/main/P0/WIKI/licencia.png)
