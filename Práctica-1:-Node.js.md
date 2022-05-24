@@ -20,8 +20,16 @@ Vamos a explicar la parte técnica de es proyecto por si estas interesado en pon
 
   
 # Manual de usuario
+## Pasos a seguir.
+1. Escribe el siguiente comando en el terminal `node tienda.js` con el que se inicia el servidor
+2. En un navegador de tu elección introduce la dirección ip del localhost **(127.0.0.1)** con el puerto donde esta escuchando el servidor **(9090)** `127.0.0.1:9090`
+3. Ahora ya estas en la tienda, donde puedes ver los diferentes productos y pinchando o bien en su nombre en la barra superior o en la foto de cada uno para ir a la pagina de cada producto.
+4. Una vez estés en la pagina del producto podrás pasar el ratón por encima de la foto para ver sus especificaciones o bien cambiar de pagina con la barra superior ( la manzana te lleva a la pagina principal)
+5. Por ultimo si pinchas en el carrito te llevar un pagina de error, que también sale cuando pinchas en el link de ayuda de la pagina principal.
 
 # Mejoras
+Se ha trabajado mucho el diseño de cada pagina para que sea más atractivo para el usuario.
+
 * **Universidad:** [Universidad Rey Juan Carlos](https://www.urjc.es/)
 * **Wiki de la asignatura:** [Wiki LTAW](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
 # Licencia 
